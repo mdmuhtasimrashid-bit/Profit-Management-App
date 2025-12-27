@@ -1,6 +1,3 @@
-import 'package:shared_preferences.dart';
-import 'dart:convert';
-
 /// Simple in-memory cache for API responses
 /// Reduces unnecessary API calls and improves app performance
 class ApiCache {
