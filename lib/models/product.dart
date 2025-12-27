@@ -1,12 +1,33 @@
+/// Product model representing an item in the inventory
+/// 
+/// Contains all essential product information including pricing,
+/// inventory levels, and identification details.
 class Product {
-  final String? id; // MongoDB _id (nullable for new products)
+  /// Unique identifier (MongoDB ObjectId or local UUID)
+  final String? id;
+  
+  /// Display name of the product
   final String name;
+  
+  /// Stock Keeping Unit - unique identifier for inventory
   final String sku;
+  
+  /// Product category for organization and filtering
   final String category;
+  
+  /// Price at which the product is sold to customers
   final double sellingPrice;
+  
+  /// Cost price of the product (for profit calculation)
   final double cost;
+  
+  /// Retail price (same as sellingPrice, kept for compatibility)
   final double price;
+  
+  /// Current stock level
   final int stock;
+  
+  /// URL or base64 encoded image of the product
   final String imageUrl;
 
   Product({

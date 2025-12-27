@@ -1,18 +1,47 @@
+/// Order model representing a customer purchase transaction
+/// 
+/// Contains order details, items, customer information, and
+/// profit tracking for business analytics.
 class Order {
+  /// Unique order identifier
   final String id;
+  
+  /// ID of the user/employee who created the order
   final String userId;
+  
+  /// List of products included in this order
   final List<OrderItem> items;
+  
+  /// Total order amount (sum of all items)
   final double totalAmount;
+  
+  /// Current order status (pending, completed, cancelled)
   final String status;
+  
+  /// Timestamp when the order was created
   final DateTime createdAt;
+  
+  /// Customer's full name
   final String? customerName;
+  
+  /// Customer's contact phone number
   final String? customerPhone;
 
-  // Admin-specific fields
+  // Admin-specific fields for reporting and analytics
+  
+  /// Human-readable order number (e.g., ORD-001)
   final String? orderNumber;
+  
+  /// Calculated profit (totalAmount - totalCost)
   final double? profit;
+  
+  /// Name of the employee who processed the order
   final String? employeeName;
+  
+  /// Commission earned by the employee on this order
   final int? commission;
+  
+  /// Date when the order was placed
   final DateTime? orderDate;
 
   Order({
