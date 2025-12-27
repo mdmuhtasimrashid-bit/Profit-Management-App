@@ -9,7 +9,12 @@ dotenv.config();
 const app = express();
 
 // Middleware
-app.use(cors());
+app.use(cors({
+  origin: process.env.ALLOWED_ORIGINS?.split(',') || '*',
+  credentials: true,
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH'],
+  allowedHeaders: ['Content-Type', 'Authorization']
+}));
 app.use(express.json({ limit: '10mb' })); // Allow large base64 images
 app.use(express.urlencoded({ extended: true }));
 app.use(morgan('dev'));
@@ -32,9 +37,10 @@ mongoose
 app.get('/health', (req, res) => {
   res.json({
     ok: true,
-    message: 'Ordinary Glow API is running',
+    message: 'Profit Management API is running',
     database: mongoose.connection.readyState === 1 ? 'connected' : 'disconnected',
-    timestamp: new Date().toISOString()
+    timestamp: new Date().toISOString(),
+    version: '1.0.0'
   });
 });
 
