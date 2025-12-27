@@ -1,6 +1,6 @@
-# Ordinary Glow - Business Management App
+# Profit Management App
 
-A Flutter-based business management application for Ordinary Glow skincare and makeup company with MongoDB backend integration.
+A comprehensive Flutter-based profit management application for tracking sales, orders, products, and employee performance with real-time analytics and MongoDB backend integration.
 
 ## 🚀 Features
 
