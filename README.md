@@ -171,7 +171,8 @@ flutter run -d chrome --dart-define=API_BASE_URL=http://localhost:4000/api
 ### Environment Variables (server/.env)
 ```env
 PORT=4000
-MONGODB_URI=mongodb://localhost:27017/ordinary_glow
+MONGODB_URI=mongodb://localhost:27017/profit_management
+NODE_ENV=development
 ```
 
 ### Flutter Build Modes
@@ -183,8 +184,28 @@ flutter run -d chrome
 flutter run -d chrome --dart-define=API_BASE_URL=http://localhost:4000/api
 
 # Production build
-flutter build web
+flutter build web --release
 ```
+
+## 🎨 Features Highlight
+
+### Real-Time Analytics
+- Daily, monthly, and yearly sales reports
+- Profit margin analysis
+- Top-performing products tracking
+- Employee performance metrics
+
+### Security
+- Secure authentication with session management
+- Role-based access control (Admin/Employee)
+- Data validation and sanitization
+- Encrypted password storage
+
+### Commission System
+- Automatic commission calculation per order
+- Configurable commission rates per employee
+- Real-time commission tracking
+- Performance-based incentives
 
 ## 🌟 Key Features Explained
 
