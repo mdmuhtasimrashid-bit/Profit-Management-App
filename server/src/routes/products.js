@@ -25,7 +25,12 @@ router.get('/', async (req, res) => {
       query.stock = { $gt: 0 };
     }
     
-    const products = await Product.find(query).sort({ createdAt: -1 });
+    // Optimized query with lean() for better performance
+    const products = await Product.find(query)
+      .sort({ createdAt: -1 })
+      .lean()
+      .exec();
+    
     res.json(products);
   } catch (error) {
     res.status(500).json({ error: error.message });

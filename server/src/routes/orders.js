@@ -12,7 +12,12 @@ router.get('/', async (req, res) => {
     if (userId) query.userId = userId;
     if (status) query.status = status;
     
-    const orders = await Order.find(query).sort({ createdAt: -1 });
+    // Optimized query with indexing support and lean()
+    const orders = await Order.find(query)
+      .sort({ createdAt: -1 })
+      .lean()
+      .exec();
+      
     res.json(orders);
   } catch (error) {
     res.status(500).json({ error: error.message });
