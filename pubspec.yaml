@@ -1,5 +1,5 @@
 name: ordinary_glow
-description: A business management app for Ordinary Glow skincare products
+description: A comprehensive profit management application with real-time analytics and order tracking
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -9,17 +9,17 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  provider: ^6.0.5
-  shared_preferences: ^2.2.2
-  http: ^1.1.0
-  intl: ^0.18.1
-  fl_chart: ^0.66.0
-  image_picker: ^1.0.7
+  provider: ^6.1.2
+  shared_preferences: ^2.2.3
+  http: ^1.2.1
+  intl: ^0.19.0
+  fl_chart: ^0.68.0
+  image_picker: ^1.0.8
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^2.0.0
+  flutter_lints: ^3.0.2
 
 flutter:
   uses-material-design: true
